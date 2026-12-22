@@ -1,177 +1,204 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — Ram Ram - Nitya Sadhana</title>
-  <style>
-    :root {
-      --bg: #ffffff;
-      --surface: #faf8f5;
-      --hero-bg: #1e2229;
-      --hero-accent: #e89b3c;
-      --text: #22262c;
-      --muted: #5a6270;
-      --border: #e5e7eb;
-      --link: #b45309;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-      font-size: 16px;
-    }
-    header.site-nav {
-      background: #14171c;
-      border-bottom: 1px solid rgba(255,255,255,0.08);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-    .nav-inner {
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 14px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-    .brand {
-      color: #ffffff;
-      font-weight: 700;
-      font-size: 17px;
-      text-decoration: none;
-      letter-spacing: 0.2px;
-    }
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-    nav a {
-      color: #d1d5db;
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 500;
-      padding-bottom: 2px;
-    }
-    nav a:hover, nav a.active {
-      color: var(--hero-accent);
-      border-bottom: 2px solid var(--hero-accent);
-    }
-    .hero {
-      background: linear-gradient(135deg, #1b1f27 0%, #2b241d 100%);
-      color: #ffffff;
-      text-align: center;
-      padding: 54px 20px;
-    }
-    .hero h1 {
-      font-size: clamp(28px, 5vw, 44px);
-      font-weight: 700;
-      letter-spacing: 0.3px;
-    }
-    main {
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 36px 20px 56px;
-    }
-    h2 {
-      font-size: 21px;
-      color: #111827;
-      margin: 28px 0 10px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid var(--border);
-    }
-    p { margin-bottom: 14px; }
-    ul { margin: 8px 0 18px 22px; }
-    li { margin-bottom: 8px; }
-    a { color: var(--link); }
-    .meta-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-left: 4px solid var(--hero-accent);
-      border-radius: 6px;
-      padding: 16px 18px;
-      margin-bottom: 24px;
-    }
-    .meta-box p { margin-bottom: 6px; }
-    .meta-box p:last-child { margin-bottom: 0; }
-    footer {
-      border-top: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--muted);
-      text-align: center;
-      font-size: 13px;
-      padding: 20px;
-    }
-    footer a { color: var(--muted); }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | Ram Ram - Nitya Sadhana</title>
+<meta name="description" content="How Ram Ram - Nitya Sadhana handles your data: Firebase, Cloud Firestore, FCM notifications, Google AdMob, Cloudflare R2 and how to delete your account. Effective 22 December 2026.">
+<meta name="theme-color" content="#fbf6ea">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://ramramapp.in/privacy-policy">
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/img/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ram Ram - Nitya Sadhana">
+<meta property="og:title" content="Privacy Policy | Ram Ram - Nitya Sadhana">
+<meta property="og:description" content="How Ram Ram - Nitya Sadhana handles your data: Firebase, Cloud Firestore, FCM notifications, Google AdMob, Cloudflare R2 and how to delete your account. Effective 22 December 2026.">
+<meta property="og:url" content="https://ramramapp.in/privacy-policy">
+<meta property="og:image" content="https://ramramapp.in/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ram Ram - Nitya Sadhana: a golden 108-bead mala around the words Ram Ram">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Privacy Policy | Ram Ram - Nitya Sadhana">
+<meta name="twitter:description" content="How Ram Ram - Nitya Sadhana handles your data: Firebase, Cloud Firestore, FCM notifications, Google AdMob, Cloudflare R2 and how to delete your account. Effective 22 December 2026.">
+<meta name="twitter:image" content="https://ramramapp.in/assets/img/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Gujarati:wght@400;600&family=Noto+Sans+Bengali:wght@400;600&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css">
+
 </head>
 <body>
-  <header class="site-nav">
-    <div class="nav-inner">
-      <a class="brand" href="/">Ram Ram - Nitya Sadhana</a>
-      <nav>
-        <a href="/">Home</a>
-        <a href="/privacy-policy" class="active">Privacy Policy</a>
-        <a href="/official-rules">Official Rules</a>
-        <a href="/contact-us">Contact Us</a>
-        <a href="/delete-account">Delete account</a>
-      </nav>
-    </div>
-  </header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.5c.2 3 3 5.8 6 6l1.2-1.4-2-1-1 .8c-1-.4-1.9-1.3-2.3-2.3l.8-1-1-2z" fill="currentColor"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="7" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.2v5.6l5-2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 7.5l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="/" aria-label="Ram Ram - Nitya Sadhana, home">
+      <img src="/assets/img/icon-192.png" width="38" height="38" alt="">
+      <span>Ram Ram<small>Nitya Sadhana</small></span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Primary">
+      <a href="/#features">Features</a>
+      <a href="/#languages">Languages</a>
+      <a href="/#plus">Sadhana Plus</a>
+      <a href="/#leaderboard">Leaderboard</a>
+      <a href="/contact-us">Support</a>
+    </nav>
+  </div>
+</header>
+<div class="scrim" aria-hidden="true"></div>
+<main id="main">
+<div class="doc-hero"><div class="wrap">
+  <span class="eyebrow">Legal</span>
+  <h1>Privacy Policy</h1>
+  <div class="doc-meta"><span><b>Effective date:</b> 22 December 2026</span><span><b>App version:</b> 0.6.0</span><span><b>Package ID:</b> in.ramramapp.nityasadhana</span></div>
+</div></div>
+<div class="wrap doc">
+  <aside class="toc" aria-label="On this page"><b>On this page</b><ol>
+    <li><a href="#collect">1. Information we collect</a></li>
+    <li><a href="#permissions">2. Android permissions</a></li>
+    <li><a href="#use">3. How we use information</a></li>
+    <li><a href="#third">4. Third-party services</a></li>
+    <li><a href="#security">5. Security &amp; retention</a></li>
+    <li><a href="#children">6. Children&rsquo;s privacy</a></li>
+    <li><a href="#rights">7. Your rights &amp; deletion</a></li>
+    <li><a href="#changes">8. Changes</a></li>
+    <li><a href="#contact">9. Contact</a></li>
+    <li><a href="#hindi">हिन्दी सारांश</a></li>
+  </ol></aside>
+  <article class="prose">
+    <p>Sumedhas Studios (&ldquo;we&rdquo;, &ldquo;our&rdquo;, &ldquo;us&rdquo;) operates the mobile application &ldquo;Ram Ram - Nitya Sadhana&rdquo; (Package ID: <code>in.ramramapp.nityasadhana</code>). This Privacy Policy explains how we collect, use, store and protect your information when you use the app. Related pages: <a href="/terms">Terms &amp; Subscription</a>, <a href="/official-rules">Official Rules</a>, <a href="/delete-account">Delete Account</a>.</p>
 
-  <section class="hero">
-    <h1>Privacy Policy</h1>
-  </section>
-
-  <main>
-    <div class="meta-box">
-      <p><strong>Privacy Policy &mdash; Ram Ram - Nitya Sadhana</strong></p>
-      <p><strong>Effective Date:</strong> December 14, 2026</p>
-      <p><strong>Package ID:</strong> in.ramramapp.nityasadhana</p>
-    </div>
-
-    <p>Sumedhas Studios (&ldquo;we&rdquo;, &ldquo;our&rdquo;, &ldquo;us&rdquo;) operates the mobile application &ldquo;Ram Ram - Nitya Sadhana&rdquo; (Package ID: in.ramramapp.nityasadhana). This Privacy Policy explains how we collect, use, store, and protect your information when you use our app.</p>
-
-    <h2>1. Information We Collect</h2>
+    <h2 id="collect">1. Information we collect</h2>
     <ul>
-      <li><strong>Age Confirmation (Stored Locally on Device):</strong> On first open, the app asks a simple 18+ age confirmation question. This answer is stored locally on your device only to determine ad personalisation settings and eligibility for Google Sign-In and the monthly leaderboard.</li>
-      <li><strong>Account Information (Optional, 18+ Only):</strong> You can use the app in Guest mode without signing in. If you are 18+ and choose to sign in using Google Sign-In, we receive your display name, email address, and profile identifier via Firebase Authentication to manage your account and leaderboard profile.</li>
-      <li><strong>App Activity, Fair-Play Rhythm &amp; Local Storage:</strong> Your settings, daily jap progress, bookmarks, unlock timestamps, Divya Sankalp vows, and downloaded bhajan audio are stored locally on your device. If signed in, your Naam Jap counts, completed malas, streaks, leaderboard rankings, and per-mala tap rhythm statistics (shortest gap, average gap, variation &mdash; used strictly to detect automated tapping/bots) are synced securely in Google Cloud Firestore.</li>
-      <li><strong>Optional Content &amp; Audio Downloads:</strong> When you tap to fetch extra public-domain text bhajans or download optional online audio bhajans, the app fetches files over HTTPS and caches them locally on your phone. These downloads do not collect or transmit any personal data.</li>
-      <li><strong>Advertising &amp; Device Data:</strong> New free users receive a 7-day ad-free period. Thereafter, for free users, we use Google AdMob to display advertisements (strictly zero ads appear on the Naam Jap screen or at app launch, and Sadhana Plus subscribers see no ads). AdMob may collect device identifiers (such as the Android Advertising ID), IP address, and ad interaction data in accordance with Google's Privacy Policy. Users who indicate they are under 18, or whose age is unconfirmed, are served strictly non-personalised advertisements only.</li>
-      <li><strong>Subscription &amp; Purchase Information:</strong> Optional Sadhana Plus subscriptions (&#8377;11 first month, then &#8377;29/month) are processed securely by Google Play Billing. We never see, collect, or store your bank account, UPI, or credit/debit card details.</li>
-      <li><strong>#1 Monthly Gift Winner Details (Collected Outside the App, 18+ India Residents Only):</strong> If you finish #1 on the monthly leaderboard and pass our manual fair-play review, we contact you via your registered email (outside the app) to confirm 18+ eligibility and Indian residency and collect a postal delivery address and contact phone number solely to dispatch your sacred physical gift.</li>
+      <li><strong>Age confirmation (on your device only).</strong> On first open the app asks a simple 18+ question. The answer stays on your phone and decides ad personalisation and eligibility for Google sign-in and the leaderboard.</li>
+      <li><strong>Account information (optional, 18+).</strong> You can use the app as a guest. If you choose Google sign-in, we receive your display name, email address and profile identifier through Firebase Authentication to manage your account and leaderboard profile.</li>
+      <li><strong>App activity &amp; progress.</strong> For signed-in users, Naam Jap counts, completed malas, streaks and leaderboard rankings are stored in <strong>Google Cloud Firestore</strong> to sync progress across devices. We also record per-mala tap-rhythm statistics (shortest gap, average gap, variation) used only to detect automated tapping. Settings, bookmarks and Divya Sankalp vows are kept locally on your device. Offline Bhajan Diary reading sends no personal data.</li>
+      <li><strong>5-Day Rewarded Ad Challenge &amp; Gurukul (Gyani) Quiz data.</strong> For signed-in users, challenge progress (stored in Cloud Firestore under <code>ad_challenge/{uid}</code>) and Gurukul Quiz stats are synced to the cloud so they are not lost when you change phones.</li>
+      <li><strong>Push notifications (Firebase Cloud Messaging).</strong> We use topic-based FCM notifications. Your device is subscribed to the <code>all_users</code> topic and to a topic for your chosen app language, so we can send devotional reminders and announcements. No personal data is used to target them. You can turn notifications off at any time in your phone&rsquo;s settings.</li>
+      <li><strong>Audio bhajans &amp; offline downloads.</strong> Audio bhajans and icons are streamed from <strong>Cloudflare R2</strong> hosting. Audio you download for offline listening is saved only on your device and is removed by &ldquo;Delete Data&rdquo; in the app, uninstalling, or clearing app storage. Optional public-domain bhajan text updates are fetched over HTTPS and cached locally.</li>
+      <li><strong>Advertising &amp; device data.</strong> New users get 7 ad-free days. After that, free users see ads served by <strong>Google AdMob</strong>, never on the Naam Jap screen or at app launch. AdMob may collect device identifiers (such as the Android Advertising ID), IP address and ad-interaction data under Google&rsquo;s Privacy Policy. Users who say they are under 18, or whose age is unconfirmed, receive non-personalised ads only. Sadhana Plus subscribers see no ads.</li>
+      <li><strong>Subscription &amp; purchase information.</strong> Sadhana Plus is processed by Google Play Billing. We never see or store your bank account, UPI or card details.</li>
+      <li><strong>Monthly #1 winner details (outside the app).</strong> If you finish #1 and pass our manual fair-play review, we contact you by your registered email to confirm 18+ eligibility and Indian residency, and collect a postal address and phone number solely to dispatch your gift. These details are deleted within 90 days after dispatch.</li>
     </ul>
 
-    <h2>2. Android Permissions Used</h2>
+    <h2 id="permissions">2. Android permissions used</h2>
+    <table>
+      <thead><tr><th>Permission</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td><code>INTERNET</code></td><td>Cloud sync, ads for free users, audio streaming, optional downloads and notifications.</td></tr>
+        <tr><td><code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code></td><td>Deliver your chosen jap and vrat reminders and reschedule them after a restart.</td></tr>
+        <tr><td><code>ACCESS_NOTIFICATION_POLICY</code> (optional)</td><td>Only if you turn on Focus / Do Not Disturb during jap. Your earlier setting is restored when you leave the Jap screen.</td></tr>
+        <tr><td><code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td><td>Keep audio bhajans playing with the screen off.</td></tr>
+        <tr><td><code>VIBRATE</code></td><td>Optional haptic feedback on each jap.</td></tr>
+      </tbody>
+    </table>
+
+    <h2 id="use">3. How we use your information</h2>
     <ul>
-      <li><strong>INTERNET:</strong> For optional cloud sync, Google AdMob ads (for free users), and optional remote bhajan/audio downloads.</li>
-      <li><strong>POST_NOTIFICATIONS &amp; RECEIVE_BOOT_COMPLETED:</strong> Only to deliver your chosen daily jap and vrat reminders and reschedule them after a phone restart.</li>
-      <li><strong>ACCESS_NOTIFICATION_POLICY (Optional):</strong> Used only if you enable Focus / Do Not Disturb mode during Naam Jap; your previous DND setting is restored automatically when you leave the Jap screen.</li>
+      <li>To run the app, sync your Naam Jap progress and leaderboard ranking, and verify fair participation.</li>
+      <li>To verify eligibility and dispatch a gift to the verified monthly #1 winner residing in India.</li>
+      <li>To show ads to free users and manage optional Sadhana Plus subscriptions.</li>
+      <li>To send topic-based devotional notifications you can disable at any time.</li>
+      <li>To respond to support and deletion requests sent to <a href="mailto:support@ramramapp.in">support@ramramapp.in</a>.</li>
     </ul>
 
-    <h2>3. How We Use Your Information</h2>
+    <h2 id="third">4. Third-party services</h2>
+    <p>The app relies on the following services, each with its own privacy policy:</p>
     <ul>
-      <li>To run the app offline, sync Naam Jap progress and leaderboard rankings for signed-in users, and verify manual fair play.</li>
-      <li>To verify eligibility and ship a sacred physical gift to the verified #1 monthly leaderboard winner residing in India.</li>
-      <li>To display ads to free users (non-personalised only for under-18 or unconfirmed users) and manage optional Sadhana Plus subscriptions.</li>
-      <li>To respond to your support or deletion requests sent to <a href="mailto:support@ramramapp.in">support@ramramapp.in</a>.</li>
-    </ul>
-
-    <h2>4. Third-Party Services</h2>
-    <p>Our app relies on trusted Google LLC services, each governed by its own privacy policy:</p>
-    <ul>
-      <li>Google Play Services &amp; Google Play Billing</li>
+      <li>Google Play Services &amp; Google Play Billing (Google LLC)</li>
       <li>Firebase Authentication &amp; Cloud Firestore (Google LLC)</li>
       <li>Google AdMob (Google LLC)</li>
+      <li>Firebase Cloud Messaging (Google LLC)</li>
+      <li>Cloudflare R2 (Cloudflare, Inc.) for audio and icon hosting</li>
     </ul>
 
-    <h2>5. Data Security &amp; Retention</h2>
-    <p>We use Google Firebase's standard security controls to protect cloud-synced data and never sell your personal information to third parties. Account and cloud progress data are retained while your account remains active or as required by applicable law. Any delivery address and contact details collected outside the
-      
+    <h2 id="security">5. Data security &amp; retention</h2>
+    <p>We use the standard security controls provided by Google Firebase to protect cloud-synced data. Account and progress data are retained while your account is active or as required by applicable law. We never sell your personal information.</p>
+
+    <h2 id="children">6. Children&rsquo;s privacy</h2>
+    <p>The app is designed for a general devotional audience and does not knowingly collect personally identifiable information from children under 13. Leaderboard, Google sign-in and gifts are for users aged 18+ only. If you believe a child has provided personal data, contact us and we will remove it promptly.</p>
+
+    <h2 id="rights">7. Your rights &amp; account deletion</h2>
+    <p>You may request deletion of your account and associated cloud data (including Ad Challenge and Quiz data) at any time. Audio downloaded for offline use can be cleared on your device with &ldquo;Delete Data&rdquo; in the app. See the <a href="/delete-account">Delete Account page</a> for step-by-step instructions, or email <a href="mailto:support@ramramapp.in">support@ramramapp.in</a>.</p>
+
+    <h2 id="changes">8. Changes to this policy</h2>
+    <p>We may update this policy as features are added. Changes will be posted on this page with a new effective date.</p>
+
+    <h2 id="contact">9. Contact</h2>
+    <p>Sumedhas Studios, Mandawa, Rajasthan, India<br>Email: <a href="mailto:support@ramramapp.in">support@ramramapp.in</a><br>Website: <a href="https://ramramapp.in">https://ramramapp.in</a></p>
+
+    <div class="hi-block" id="hindi" lang="hi">
+      <span class="tag">हिन्दी सारांश</span>
+      <h2>प्राइवेसी पॉलिसी — राम राम - नित्य साधना</h2>
+      <p><strong>लागू होने की तारीख:</strong> 22 दिसंबर 2026</p>
+      <ul>
+        <li><strong>अकाउंट (वैकल्पिक, 18+):</strong> Google साइन-इन करने पर Firebase Authentication से आपका नाम, ईमेल और प्रोफ़ाइल पहचान मिलती है।</li>
+        <li><strong>प्रगति:</strong> साइन-इन यूज़र की जाप गिनती, मालाएँ, लगातार दिन और लीडरबोर्ड रैंक Google Cloud Firestore में सुरक्षित रहते हैं।</li>
+        <li><strong>विज्ञापन:</strong> मुफ़्त यूज़र को Google AdMob के विज्ञापन दिखते हैं (जाप स्क्रीन पर कभी नहीं)। 18 से कम या अपुष्ट उम्र वालों को सिर्फ़ गैर-वैयक्तिकृत विज्ञापन।</li>
+        <li><strong>सब्सक्रिप्शन:</strong> भुगतान Google Play Billing से होता है। हम बैंक, UPI या कार्ड विवरण नहीं रखते।</li>
+        <li><strong>पुश नोटिफ़िकेशन (FCM):</strong> आपका डिवाइस <code>all_users</code> टॉपिक और आपकी चुनी भाषा के टॉपिक से जुड़ता है। इसके लिए कोई निजी जानकारी इस्तेमाल नहीं होती। फ़ोन की सेटिंग में कभी भी बंद करें।</li>
+        <li><strong>5-दिन विज्ञापन चैलेंज और गुरुकुल क्विज़:</strong> साइन-इन यूज़र का डेटा Cloud Firestore में (<code>ad_challenge/{uid}</code>) सिंक होता है।</li>
+        <li><strong>ऑडियो भजन:</strong> Cloudflare R2 से स्ट्रीम होते हैं। ऑफ़लाइन डाउनलोड सिर्फ़ आपके फ़ोन में रहते हैं और &ldquo;Delete Data&rdquo;, ऐप हटाने या स्टोरेज साफ़ करने पर मिट जाते हैं।</li>
+        <li><strong>डेटा मिटाना:</strong> अकाउंट और क्लाउड डेटा मिटाने के लिए <a href="/delete-account">Delete Account</a> पेज देखें या <a href="mailto:support@ramramapp.in">support@ramramapp.in</a> पर लिखें। हम आपकी निजी जानकारी कभी नहीं बेचते।</li>
+      </ul>
+    </div>
+  </article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Ram Ram &middot; Nitya Sadhana</div>
+        <p>A quiet daily Naam Jap companion, crafted by Sumedhas Studios in Mandawa, Rajasthan, India.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="/#features">Features</a></li>
+          <li><a href="/#languages">Languages</a></li>
+          <li><a href="/#plus">Sadhana Plus</a></li>
+          <li><a href="/#leaderboard">Leaderboard</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal &amp; help</h4>
+        <ul>
+          <li><a href="/privacy-policy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms &amp; Subscription</a></li>
+          <li><a href="/official-rules">Official Rules</a></li>
+          <li><a href="/contact-us">Contact Us</a></li>
+          <li><a href="/delete-account">Delete Account</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Community</h4>
+        <ul>
+          <li><a href="https://whatsapp.com/channel/0029VbEJ2pgHLHQRhIgmvv07" target="_blank" rel="noopener">WhatsApp Channel</a></li>
+          <li><a href="https://www.instagram.com/sumedhas_studios" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://x.com/Sumedhasstudios" target="_blank" rel="noopener">X</a></li>
+          <li><a href="https://youtube.com/@sumedhasstudios" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="mailto:support@ramramapp.in">support@ramramapp.in</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 Sumedhas Studios. All rights reserved.</span>
+      <span>Package ID: in.ramramapp.nityasadhana &middot; Jai Shri Ram</span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

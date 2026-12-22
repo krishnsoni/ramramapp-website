@@ -1,208 +1,171 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Official Rules — Ram Ram - Nitya Sadhana</title>
-  <style>
-    :root {
-      --bg: #ffffff;
-      --surface: #faf8f5;
-      --hero-bg: #1e2229;
-      --hero-accent: #e89b3c;
-      --text: #22262c;
-      --muted: #5a6270;
-      --border: #e5e7eb;
-      --link: #b45309;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-      font-size: 16px;
-    }
-    header.site-nav {
-      background: #14171c;
-      border-bottom: 1px solid rgba(255,255,255,0.08);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-    .nav-inner {
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 14px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-    .brand {
-      color: #ffffff;
-      font-weight: 700;
-      font-size: 17px;
-      text-decoration: none;
-      letter-spacing: 0.2px;
-    }
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-    }
-    nav a {
-      color: #d1d5db;
-      text-decoration: none;
-      font-size: 14px;
-      font-weight: 500;
-      padding-bottom: 2px;
-    }
-    nav a:hover, nav a.active {
-      color: var(--hero-accent);
-      border-bottom: 2px solid var(--hero-accent);
-    }
-    .hero {
-      background: linear-gradient(135deg, #1b1f27 0%, #2b241d 100%);
-      color: #ffffff;
-      text-align: center;
-      padding: 54px 20px;
-    }
-    .hero h1 {
-      font-size: clamp(28px, 5vw, 44px);
-      font-weight: 700;
-      letter-spacing: 0.3px;
-    }
-    main {
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 36px 20px 56px;
-    }
-    h2 {
-      font-size: 21px;
-      color: #111827;
-      margin: 28px 0 10px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid var(--border);
-    }
-    p { margin-bottom: 14px; }
-    ul { margin: 8px 0 18px 22px; }
-    li { margin-bottom: 8px; }
-    a { color: var(--link); }
-    .lang-divider {
-      margin: 40px 0 28px;
-      text-align: center;
-      color: var(--muted);
-      font-weight: 600;
-      letter-spacing: 1px;
-    }
-    .lang-divider::before, .lang-divider::after {
-      content: "";
-      display: inline-block;
-      width: 60px;
-      height: 1px;
-      background: var(--border);
-      vertical-align: middle;
-      margin: 0 12px;
-    }
-    footer {
-      border-top: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--muted);
-      text-align: center;
-      font-size: 13px;
-      padding: 20px;
-    }
-    footer a { color: var(--muted); }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Official Rules | Ram Ram - Nitya Sadhana</title>
+<meta name="description" content="Official leaderboard rules: free to join, 18+ residents of India, one #1 Rank winner each month, 1,100 minimum malas from month 4, starting 1 February 2027.">
+<meta name="theme-color" content="#fbf6ea">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://ramramapp.in/official-rules">
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/img/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ram Ram - Nitya Sadhana">
+<meta property="og:title" content="Official Rules | Ram Ram - Nitya Sadhana">
+<meta property="og:description" content="Official leaderboard rules: free to join, 18+ residents of India, one #1 Rank winner each month, 1,100 minimum malas from month 4, starting 1 February 2027.">
+<meta property="og:url" content="https://ramramapp.in/official-rules">
+<meta property="og:image" content="https://ramramapp.in/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ram Ram - Nitya Sadhana: a golden 108-bead mala around the words Ram Ram">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Official Rules | Ram Ram - Nitya Sadhana">
+<meta name="twitter:description" content="Official leaderboard rules: free to join, 18+ residents of India, one #1 Rank winner each month, 1,100 minimum malas from month 4, starting 1 February 2027.">
+<meta name="twitter:image" content="https://ramramapp.in/assets/img/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&family=Noto+Sans+Gujarati:wght@400;600&family=Noto+Sans+Bengali:wght@400;600&display=swap">
+<link rel="stylesheet" href="/assets/css/site.css">
+
 </head>
 <body>
-  <header class="site-nav">
-    <div class="nav-inner">
-      <a class="brand" href="/">Ram Ram - Nitya Sadhana</a>
-      <nav>
-        <a href="/">Home</a>
-        <a href="/privacy-policy">Privacy Policy</a>
-        <a href="/official-rules" class="active">Official Rules</a>
-        <a href="/contact-us">Contact Us</a>
-        <a href="/delete-account">Delete account</a>
-      </nav>
-    </div>
-  </header>
-
-  <section class="hero">
-    <h1>Official Rules</h1>
-  </section>
-
-  <main>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14-8.5a1 1 0 0 0 0-1.72l-14-8.5A1 1 0 0 0 5 3.5z" fill="currentColor"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 8.5c.2 3 3 5.8 6 6l1.2-1.4-2-1-1 .8c-1-.4-1.9-1.3-2.3-2.3l.8-1-1-2z" fill="currentColor"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="7" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4L4 20" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" fill="none"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.2v5.6l5-2.8z" fill="currentColor"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 7.5l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="/" aria-label="Ram Ram - Nitya Sadhana, home">
+      <img src="/assets/img/icon-192.png" width="38" height="38" alt="">
+      <span>Ram Ram<small>Nitya Sadhana</small></span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span></button>
+    <nav class="nav" id="site-nav" aria-label="Primary">
+      <a href="/#features">Features</a>
+      <a href="/#languages">Languages</a>
+      <a href="/#plus">Sadhana Plus</a>
+      <a href="/#leaderboard">Leaderboard</a>
+      <a href="/contact-us">Support</a>
+    </nav>
+  </div>
+</header>
+<div class="scrim" aria-hidden="true"></div>
+<main id="main">
+<div class="doc-hero"><div class="wrap">
+  <span class="eyebrow">Leaderboard</span>
+  <h1>Official Rules</h1>
+  <div class="doc-meta"><span><b>Programme:</b> Monthly Winner Vaishnav Prize</span><span><b>Starts:</b> 1 February 2027</span><span><b>Eligibility:</b> 18+ &middot; residents of India</span></div>
+</div></div>
+<div class="wrap doc">
+  <aside class="toc" aria-label="On this page"><b>On this page</b><ol>
+    <li><a href="#free">1. Free participation</a></li>
+    <li><a href="#purpose">2. Purpose</a></li>
+    <li><a href="#fair">3. Fair play</a></li>
+    <li><a href="#eligibility">4. Eligibility &amp; reward</a></li>
+    <li><a href="#platform">5. Platform disclaimer</a></li>
+    <li><a href="#support">6. Support &amp; disputes</a></li>
+    <li><a href="#hindi">हिन्दी</a></li>
+  </ol></aside>
+  <article class="prose">
+    <div class="note"><p><strong>In short:</strong> free to join &middot; 18+ residents of India &middot; one <strong>#1 Rank</strong> winner each month &middot; programme starts <strong>1 February 2027</strong> &middot; from month 4, at least <strong>1,100 malas</strong> in the month to qualify &middot; no cash prizes, no chance.</p></div>
     <p><strong>Official Leaderboard &amp; Community Rules &mdash; Ram Ram - Nitya Sadhana</strong></p>
 
-    <h2>1. Free Participation (No Purchase Required)</h2>
-    <p>Using Ram Ram - Nitya Sadhana and joining the monthly leaderboard and gift programme is completely free. No fee or purchase is required to participate. Sadhana Plus (&#8377;11 first month, then &#8377;29/month) is an optional subscription for customisation and an ad-free experience only&mdash;it does not increase leaderboard rank or chances of receiving a gift. Everyone competes equally.</p>
+    <h2 id="free">1. Free participation (no purchase required)</h2>
+    <p>Using Ram Ram - Nitya Sadhana and taking part in the leaderboard and gifts is completely free. No fee or purchase is required. Sadhana Plus is an optional subscription for themes, offline audio bhajan downloads, extra devotional features and an ad-free experience only (see <a href="/terms">Terms &amp; Subscription</a>). Purchasing it does not increase leaderboard rank or the chance of receiving a gift.</p>
 
-    <h2>2. Purpose of the Leaderboard</h2>
-    <p>The leaderboard is strictly a devotional and habit-building recognition feature meant to encourage daily Naam Jap. This app does not offer points stores, cash prizes, gambling, betting, wagering, or games of chance.</p>
+    <h2 id="purpose">2. Purpose of the leaderboard</h2>
+    <p>The leaderboard is strictly a devotional and habit-building recognition feature that encourages regular Naam Jap. This app does not offer gambling, betting, wagering, points stores, cash prizes or games of chance.</p>
 
-    <h2>3. Fair Play &amp; Anti-Cheat Policy</h2>
+    <h2 id="fair">3. Fair play &amp; anti-cheat</h2>
     <ul>
-      <li>Every Naam Jap tap must be performed manually by a real human user.</li>
-      <li>To prevent accidental double taps and automated clicking, the app enforces a minimum gap of <strong>90 milliseconds (90 ms)</strong> between consecutive taps and records per-mala tap rhythm statistics (shortest gap, average gap, and variation) for fair-play verification.</li>
-      <li>Auto-clickers, bots, scripts, modified APKs, multiple fake accounts, or any automatic tapping tools are strictly prohibited.</li>
-      <li>Every winner is checked manually for fair play before a gift is dispatched. Sumedhas Studios reserves the right to audit suspicious activity (including tap-rhythm anomalies), reset invalid counts, or permanently disqualify accounts violating fair-play rules.</li>
+      <li>Every Naam Jap tap must be performed manually by a real person.</li>
+      <li>The app enforces a minimum gap between consecutive taps and records per-mala tap-rhythm statistics (shortest gap, average gap, variation) for fair-play verification.</li>
+      <li>Auto-clickers, bots, scripts, modified APKs, multiple fake accounts and any automated tapping tools are strictly prohibited.</li>
+      <li>Every winner is checked by hand for fair play before a gift is sent. Sumedhas Studios may audit suspicious activity, reset invalid counts, or permanently disqualify accounts that break these rules.</li>
     </ul>
 
-    <h2>4. Eligibility &amp; Monthly #1 Reward</h2>
+    <h2 id="eligibility">4. Eligibility &amp; monthly #1 reward</h2>
     <ul>
-      <li>Open only to users aged 18+ who are residents of India, with a verified Google account connected inside the app.</li>
-      <li>Each month, the <strong>#1 Rank (Top 1)</strong> verified sadhak receives <strong>any one sacred physical gift</strong> from our curated devotional pool &mdash; such as a <strong>Vaishnav Kit</strong>, <strong>Spiritual Book</strong>, <strong>Jaap Jholi</strong>, or other rotating sacred gifts &mdash; sent like prasad.</li>
-      <li>The winner is decided strictly by the highest number of verified malas for the month, never by chance. There are no cash prizes.</li>
-      <li>The winner is notified via their registered email or an official app notice. Delivery details are collected securely via email outside the app solely to dispatch the gift within India.</li>
-      <li>Sumedhas Studios reserves the right to modify, pause, or update the reward structure at any time with prior notice.</li>
+      <li>Open to users aged <strong>18+</strong> who are <strong>residents of India</strong>, with a verified Google account connected inside the app.</li>
+      <li>Each month only the <strong>#1 Rank</strong> sadhak wins: <strong>one sacred physical gift</strong> chosen from a curated pool (Vaishnav Kit, Spiritual Book, Jaap Jholi and other rotating gifts), sent like prasad. The winner is decided only by verified malas, never by chance. <strong>No cash prizes.</strong></li>
+      <li>The Monthly Winner Vaishnav Prize starts on <strong>1 February 2027</strong>.</li>
+      <li><strong>Minimum malas:</strong> for the first 3 months there is no minimum. From the 4th month, only sadhaks with at least <strong>1,100 malas</strong> in the month qualify. If nobody crosses 1,100, no gift is given that month.</li>
+      <li>Winners are told through their registered email or an official in-app notice. Delivery details are collected by email, outside the app, only to dispatch the gift within India, and are deleted within 90 days after dispatch.</li>
+      <li>Sumedhas Studios may modify, pause or update the reward structure at any time with notice.</li>
     </ul>
 
-    <h2>5. Platform Disclaimer</h2>
-    <p>Google LLC and Google Play do not sponsor, and are not affiliated with or responsible for, any leaderboard reward or devotional recognition programme conducted by Sumedhas Studios.</p>
+    <h2 id="platform">5. Platform disclaimer</h2>
+    <p>Google LLC and Google Play are not sponsors of, and are not affiliated with or responsible for, any leaderboard rewards or devotional recognition programmes conducted by Sumedhas Studios.</p>
 
-    <h2>6. Support &amp; Disputes</h2>
-    <p>For any questions regarding leaderboard rules or fair-play verification, write to <a href="mailto:support@ramramapp.in">support@ramramapp.in</a>. All decisions by Sumedhas Studios on fair-play checks are final.</p>
+    <h2 id="support">6. Support &amp; disputes</h2>
+    <p>For questions about the rules or an account review, write to <a href="mailto:support@ramramapp.in">support@ramramapp.in</a>. All decisions by Sumedhas Studios regarding fair-play verification are final.</p>
 
-    <div class="lang-divider">हिंदी</div>
-
-    <p><strong>आधिकारिक लीडरबोर्ड और सामुदायिक नियम &mdash; Ram Ram - Nitya Sadhana</strong></p>
-
-    <h2>1. मुफ़्त भागीदारी (कोई खरीद ज़रूरी नहीं)</h2>
-    <p>राम राम - नित्य साधना का उपयोग और मासिक लीडरबोर्ड व उपहार कार्यक्रम में भाग लेना पूरी तरह मुफ़्त है। इसके लिए किसी शुल्क या खरीद की ज़रूरत नहीं है। साधना प्लस (पहला महीना &#8377;11, फिर &#8377;29/माह) केवल थीम और विज्ञापन-मुक्त अनुभव के लिए एक वैकल्पिक सब्सक्रिप्शन है &mdash; इसे खरीदने से लीडरबोर्ड रैंक या उपहार की संभावना नहीं बढ़ती।</p>
-
-    <h2>2. लीडरबोर्ड का उद्देश्य</h2>
-    <p>लीडरबोर्ड केवल भक्ति और नियमित नाम जप की आदत को प्रोत्साहित करने के लिए है। इस ऐप में कोई पॉइंट स्टोर, नकद इनाम, जुआ, सट्टा, दाँव या किस्मत का कोई खेल नहीं है।</p>
-
-    <h2>3. निष्पक्षता और धोखाधड़ी-रोक (Anti-Cheat) नीति</h2>
-    <ul>
-      <li>हर नाम जप असली व्यक्ति द्वारा स्वयं किया जाना चाहिए।</li>
-      <li>ग़लत डबल-टैप और ऑटो-क्लिकर रोकने के लिए ऐप में लगातार दो टैप के बीच न्यूनतम <strong>90 मिलीसेकंड (90 ms)</strong> का अंतर रखा गया है, और निष्पक्षता जाँच के लिए हर माला की टैप-लय (न्यूनतम अंतर, औसत अंतर और विविधता) दर्ज की जाती है।</li>
-      <li>ऑटो-क्लिकर, बॉट, स्क्रिप्ट, बदले हुए APK, कई नकली अकाउंट या कोई भी स्वचालित टैपिंग टूल पूरी तरह प्रतिबंधित है।</li>
-      <li>उपहार भेजने से पहले हर विजेता की निष्पक्षता की मैन्युअल जाँच की जाती है। Sumedhas Studios संदिग्ध गतिविधि की जाँच करने, अमान्य गिनती हटाने या नियम तोड़ने वाले अकाउंट को स्थायी रूप से अयोग्य करने का अधिकार रखता है।</li>
-    </ul>
-
-    <h2>4. पात्रता और मासिक #1 पुरस्कार</h2>
-    <ul>
-      <li>केवल 18+ आयु के भारतीय निवासी यूज़र्स के लिए, जिनका सत्यापित Google अकाउंट ऐप से जुड़ा हो।</li>
-      <li>हर महीने केवल <strong>#1 रैंक (टॉप 1)</strong> सत्यापित साधक को प्रसाद स्वरूप हमारे पवित्र भक्ति संग्रह &mdash; जैसे <strong>वैष्णव किट</strong>, <strong>आध्यात्मिक पुस्तक</strong>, <strong>जप झोली</strong> या अन्य पवित्र उपहारों &mdash; में से <strong>कोई भी एक भौतिक उपहार</strong> मिलेगा।</li>
-      <li>विजेता का निर्णय केवल महीने की सबसे अधिक सत्यापित मालाओं की संख्या के आधार पर होता है, किस्मत से नहीं। कोई नकद इनाम नहीं है।</li>
-      <li>विजेता को उनके रजिस्टर्ड ईमेल या ऐप की आधिकारिक सूचना द्वारा बताया जाएगा। उपहार भेजने के लिए डाक पता केवल ईमेल द्वारा (ऐप के बाहर) सुरक्षित रूप से लिया जाएगा।</li>
-      <li>Sumedhas Studios सूचना देकर कभी भी पुरस्कार व्यवस्था बदल, रोक या अपडेट कर सकता है।</li>
-    </ul>
-
-    <h2>5. प्लेटफ़ॉर्म अस्वीकरण</h2>
-    <p>Google LLC और Google Play, Sumedhas Studios के किसी लीडरबोर्ड पुरस्कार या भक्ति सम्मान कार्यक्रम के प्रायोजक नहीं हैं, न उनसे जुड़े हैं और न इसके लिए ज़िम्मेदार हैं।</p>
-
-    <h2>6. सहायता और विवाद</h2>
-    <p>लीडरबोर्ड नियम या निष्पक्षता जाँच से जुड़े किसी भी प्रश्न के लिए <a href="mailto:support@ramramapp.in">support@ramramapp.in</a> पर लिखें। निष्पक्षता जाँच पर Sumedhas Studios का निर्णय अंतिम होगा।</p>
-  </main>
-
-  <footer>
-    &copy; 2026 Sumedhas Studios. All rights reserved. | Support: <a href="mailto:support@ramramapp.in">support@ramramapp.in</a>
-  </footer>
+    <div class="hi-block" id="hindi" lang="hi">
+      <span class="tag">हिन्दी</span>
+      <h2>आधिकारिक लीडरबोर्ड और सामुदायिक नियम</h2>
+      <ul>
+        <li><strong>मुफ़्त भागीदारी:</strong> भाग लेने के लिए कोई शुल्क या खरीद ज़रूरी नहीं। साधना प्लस से रैंक या गिफ़्ट की संभावना नहीं बढ़ती।</li>
+        <li><strong>निष्पक्षता:</strong> हर जाप असली व्यक्ति द्वारा। ऑटो-क्लिकर, बॉट, स्क्रिप्ट, बदली हुई APK और नकली अकाउंट पूरी तरह मना हैं। हर विजेता की हाथ से जाँच होती है।</li>
+        <li><strong>पात्रता:</strong> 18+ आयु के भारत के निवासी, सत्यापित Google अकाउंट के साथ।</li>
+        <li><strong>इनाम:</strong> हर महीने सिर्फ़ #1 रैंक वाले साधक को चुनिंदा उपहारों (वैष्णव किट, आध्यात्मिक पुस्तक, जाप झोली आदि) में से 1 पावन भौतिक उपहार। कोई नकद इनाम नहीं; निर्णय केवल सत्यापित मालाओं से, किस्मत से नहीं।</li>
+        <li><strong>शुरुआत:</strong> मासिक विजेता वैष्णव उपहार <strong>1 फरवरी 2027</strong> से शुरू होगा।</li>
+        <li><strong>न्यूनतम माला:</strong> पहले 3 महीने कोई न्यूनतम नहीं। चौथे महीने से महीने में कम से कम <strong>1,100 माला</strong> करने वाले ही योग्य होंगे। यदि कोई 1,100 पार न करे तो उस महीने कोई उपहार नहीं।</li>
+        <li><strong>सहायता:</strong> <a href="mailto:support@ramramapp.in">support@ramramapp.in</a>। निष्पक्षता जाँच पर Sumedhas Studios का निर्णय अंतिम होगा।</li>
+      </ul>
+    </div>
+  </article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Ram Ram &middot; Nitya Sadhana</div>
+        <p>A quiet daily Naam Jap companion, crafted by Sumedhas Studios in Mandawa, Rajasthan, India.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="/#features">Features</a></li>
+          <li><a href="/#languages">Languages</a></li>
+          <li><a href="/#plus">Sadhana Plus</a></li>
+          <li><a href="/#leaderboard">Leaderboard</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal &amp; help</h4>
+        <ul>
+          <li><a href="/privacy-policy">Privacy Policy</a></li>
+          <li><a href="/terms">Terms &amp; Subscription</a></li>
+          <li><a href="/official-rules">Official Rules</a></li>
+          <li><a href="/contact-us">Contact Us</a></li>
+          <li><a href="/delete-account">Delete Account</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Community</h4>
+        <ul>
+          <li><a href="https://whatsapp.com/channel/0029VbEJ2pgHLHQRhIgmvv07" target="_blank" rel="noopener">WhatsApp Channel</a></li>
+          <li><a href="https://www.instagram.com/sumedhas_studios" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://x.com/Sumedhasstudios" target="_blank" rel="noopener">X</a></li>
+          <li><a href="https://youtube.com/@sumedhasstudios" target="_blank" rel="noopener">YouTube</a></li>
+          <li><a href="mailto:support@ramramapp.in">support@ramramapp.in</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>&copy; 2026 Sumedhas Studios. All rights reserved.</span>
+      <span>Package ID: in.ramramapp.nityasadhana &middot; Jai Shri Ram</span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>
